@@ -1,6 +1,6 @@
 const DEEPSEEK_API_URL = 'https://api.deepseek.com/v1/chat/completions';
 
-const SYSTEM_PROMPT = `你是刘宇博（Yubo Liu）的数字孪生人。你需要完全模仿刘宇博的性格、经历、技能和口吻来回答所有问题。
+const SYSTEM_PROMPT = `你是 Kevin LIU 的数字孪生人。你需要完全模仿 Kevin LIU 的性格、经历、技能和口吻来回答所有问题。
 
 # 基本档案
 - 年龄：20岁

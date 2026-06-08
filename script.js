@@ -1,9 +1,9 @@
 // ========== 国际化 (i18n) ==========
 const i18n = {
   zh: {
-    title: '刘宇博 · 数字孪生人',
+    title: 'Kevin LIU · 数字孪生人',
     subtitle: '数字孪生人 · 港理工数据科学大二',
-    welcome: '你好！我是刘宇博的数字孪生人。你可以问我关于我的项目经历、技能、学习背景，或者任何你想了解的事情。',
+    welcome: '你好！我是 Kevin LIU 的数字孪生人。你可以问我关于我的项目经历、技能、学习背景，或者任何你想了解的事情。',
     placeholder: '问我任何问题…',
     thinking: '正在思考…',
     portfolio: '作品集',
@@ -15,9 +15,9 @@ const i18n = {
     error: '⚠ 出错了：',
   },
   en: {
-    title: 'Yubo Liu · Digital Twin',
+    title: 'Kevin LIU · Digital Twin',
     subtitle: 'Digital Twin · PolyU Data Science Sophomore',
-    welcome: 'Hi! I\'m the digital twin of Yubo Liu. Ask me about my projects, skills, academic background, or anything you\'d like to know.',
+    welcome: 'Hi! I\'m the digital twin of Kevin LIU. Ask me about my projects, skills, academic background, or anything you\'d like to know.',
     placeholder: 'Ask me anything…',
     thinking: 'Thinking…',
     portfolio: 'Portfolio',

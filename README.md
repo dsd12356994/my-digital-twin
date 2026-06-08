@@ -1,4 +1,4 @@
-# 刘宇博 · 数字孪生人
+# Kevin LIU · 数字孪生人
 
 基于简历定制的 AI 数字孪生聊天网页，部署在 Vercel 上，通过 Serverless Function 安全调用 DeepSeek API。
 
