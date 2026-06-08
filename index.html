@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" id="html-root">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>刘宇博 · 数字孪生人</title>
+  <title data-i18n="title">刘宇博 · 数字孪生人</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,24 +12,32 @@
   <div class="app">
     <header class="header">
       <div class="header-glow"></div>
-      <a
-        href="https://github.com/dsd12356994"
-        class="portfolio-btn"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="查看 GitHub 作品集"
-      >
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-        </svg>
-        作品集
-      </a>
+      <div class="header-top">
+        <button class="lang-toggle" id="lang-toggle" aria-label="切换语言">
+          <span class="lang-option active" data-lang="zh">中</span>
+          <span class="lang-divider">/</span>
+          <span class="lang-option" data-lang="en">EN</span>
+        </button>
+        <a
+          href="https://github.com/dsd12356994"
+          class="portfolio-btn"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub Portfolio"
+          data-i18n="portfolioLabel"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          <span data-i18n="portfolio">作品集</span>
+        </a>
+      </div>
       <div class="header-content">
         <div class="logo">
           <span class="logo-icon">◈</span>
           <h1>Yubo Liu</h1>
         </div>
-        <p class="subtitle">数字孪生人 · 港理工数据科学大二</p>
+        <p class="subtitle" data-i18n="subtitle">数字孪生人 · 港理工数据科学大二</p>
       </div>
     </header>
 
@@ -38,14 +46,14 @@
         <div class="message message-assistant">
           <div class="message-avatar">博</div>
           <div class="message-bubble">
-            <p>你好！我是刘宇博的数字孪生人。你可以问我关于我的项目经历、技能、学习背景，或者任何你想了解的事情。</p>
+            <p data-i18n="welcome">你好！我是刘宇博的数字孪生人。你可以问我关于我的项目经历、技能、学习背景，或者任何你想了解的事情。</p>
           </div>
         </div>
       </div>
 
       <div class="typing-indicator" id="typing-indicator" hidden>
         <span class="typing-dots"><span></span><span></span><span></span></span>
-        <span class="typing-text">正在思考…</span>
+        <span class="typing-text" data-i18n="thinking">正在思考…</span>
       </div>
     </main>
 
@@ -53,6 +61,7 @@
       <div class="input-wrapper">
         <textarea
           id="message-input"
+          data-i18n-placeholder="placeholder"
           placeholder="问我任何问题…"
           rows="1"
           aria-label="消息输入框"

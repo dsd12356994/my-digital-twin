@@ -64,11 +64,17 @@ module.exports = async function handler(req, res) {
     });
   }
 
-  const { message } = req.body || {};
+  const { message, lang } = req.body || {};
 
   if (!message || typeof message !== 'string' || !message.trim()) {
-    return res.status(400).json({ error: '请提供有效的 message 字段' });
+    const errMsg = lang === 'en' ? 'Please provide a valid message field' : '请提供有效的 message 字段';
+    return res.status(400).json({ error: errMsg });
   }
+
+  // 根据语言调整 system prompt
+  const langInstruction = lang === 'en'
+    ? '\n\nIMPORTANT: Please respond in English. The user is speaking English to you.'
+    : '\n\n重要提示：请用中文回答用户的问题。';
 
   try {
     const response = await fetch(DEEPSEEK_API_URL, {
@@ -80,7 +86,7 @@ module.exports = async function handler(req, res) {
       body: JSON.stringify({
         model: 'deepseek-chat',
         messages: [
-          { role: 'system', content: SYSTEM_PROMPT },
+          { role: 'system', content: SYSTEM_PROMPT + langInstruction },
           { role: 'user', content: message.trim() }
         ],
         stream: false
